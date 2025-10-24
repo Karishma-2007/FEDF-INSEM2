@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Inception",
+    "genre": "Science Fiction",
+    "rating": 8.8,
+    "availability": "Now Showing"
+  },
+  {
+    "title": "Avengers: Endgame",
+    "genre": "Action",
+    "rating": 8.4,
+    "availability": "Now Showing"
+  },
+  {
+    "title": "Dune: Part Two",
+    "genre": "Adventure",
+    "rating": 8.7,
+    "availability": "Coming Soon"
+  },
+  {
+    "title": "The Batman",
+    "genre": "Action",
+    "rating": 7.9,
+    "availability": "Now Showing"
+  },
+  {
+    "title": "Inside Out 2",
+    "genre": "Animation",
+    "rating": 8.2,
+    "availability": "Coming Soon"
+  }
+]
